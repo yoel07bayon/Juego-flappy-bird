@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Flappy Bird</string>
+
+    <string name="Btn_Salir">Salir</string>
+    <string name="PuntajeTXT">Score</string>
+    <string name="Puntaje">0</string>
+    <string name="MejorPuntajeTXT">Best</string>
+    <string name="MejorPuntaje">0</string>
+
+    <!-- MAIN ACTIVITY -->
+    <string name="AcercaDeMenu">ACERCA DE</string>
+    <string name="SalirMenu">SALIR</string>
+
+    <!-- ACERCA DE -->
+    <string name="DesarrolladorPorTXT">Desarrollado Por</string>
+    <string name="Desarrollador">Noe Cabrera</string>
+    <string name="Cerrar">Cerrar</string>
+</resources>
